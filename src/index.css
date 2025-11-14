@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 210 20% 98%;
+    --foreground: 215 25% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 25% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 25% 15%;
+
+    --primary: 215 85% 25%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 180 45% 55%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 210 20% 95%;
+    --muted-foreground: 215 15% 45%;
+
+    --accent: 180 65% 45%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 75% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 215 15% 88%;
+    --input: 215 15% 88%;
+    --ring: 215 85% 25%;
+
+    --radius: 0.5rem;
+
+    --corporate-navy: 215 85% 25%;
+    --corporate-teal: 180 65% 45%;
+    --corporate-light: 210 30% 96%;
+    --corporate-gray: 215 15% 65%;
+    
+    --gradient-primary: linear-gradient(135deg, hsl(215 85% 25%), hsl(215 75% 35%));
+    --gradient-accent: linear-gradient(135deg, hsl(180 65% 45%), hsl(180 55% 55%));
+    
+    --shadow-sm: 0 1px 3px hsl(215 25% 15% / 0.08);
+    --shadow-md: 0 4px 12px hsl(215 25% 15% / 0.12);
+    --shadow-lg: 0 10px 30px hsl(215 25% 15% / 0.15);
+  }
+
+  .dark {
+    --background: 215 30% 10%;
+    --foreground: 210 20% 95%;
+
+    --card: 215 25% 15%;
+    --card-foreground: 210 20% 95%;
+
+    --popover: 215 25% 15%;
+    --popover-foreground: 210 20% 95%;
+
+    --primary: 180 65% 50%;
+    --primary-foreground: 215 30% 10%;
+
+    --secondary: 215 25% 20%;
+    --secondary-foreground: 210 20% 95%;
+
+    --muted: 215 20% 18%;
+    --muted-foreground: 215 15% 60%;
+
+    --accent: 180 65% 45%;
+    --accent-foreground: 210 20% 95%;
+
+    --destructive: 0 65% 50%;
+    --destructive-foreground: 210 20% 95%;
+
+    --border: 215 20% 22%;
+    --input: 215 20% 22%;
+    --ring: 180 65% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
